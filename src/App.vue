@@ -9,7 +9,7 @@ body {
 
     <HeaderPartAll />
     <MainPartAll/>
-
+    <FooterPartAll />
 
 
 </template>
@@ -19,5 +19,6 @@ body {
 <script setup>
 import HeaderPartAll from './components/HeaderPartAll.vue'
 import MainPartAll from './components/MainPartAll.vue'
+import FooterPartAll from './components/FooterPartAll.vue'
 
 </script>
